@@ -3,8 +3,8 @@ import java.util.Properties
 
 plugins {
     id("com.android.application") version "9.5.2"
-    id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("se.patrikerdes.use-latest-versions") version "0.2.19"
     id("com.github.ben-manes.versions") version "0.67.0"
     jacoco
@@ -45,9 +45,9 @@ android {
         applicationId = packagePath
         minSdk = 24
         // don't update manually, use the dedicated gitlab job instead ("scheduled" manual job)
-        versionCode = 42
+        versionCode = 43
         // don't update manually, use the dedicated gitlab job instead ("scheduled" manual job)
-        versionName = "1.9.12"
+        versionName = "1.9.13"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -107,7 +107,7 @@ android {
 }
 
 dependencies {
-    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     val activityVersion = "1.13.0"
     val coreKtxVersion = "1.19.1"
     val appcompatVersion = "1.8.0"
@@ -129,7 +129,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:$kotlinxSerializationVersion")
 
     val junitVersion = "4.13.2"
-    val mockitoVersion = "5.24.0"
+    val mockitoVersion = "5.25.0"
     val testServicesVersion = "1.6.0"
 
     androidTestImplementation(composeBom)
