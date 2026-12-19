@@ -45,9 +45,9 @@ android {
         applicationId = packagePath
         minSdk = 24
         // don't update manually, use the dedicated gitlab job instead ("scheduled" manual job)
-        versionCode = 43
+        versionCode = 44
         // don't update manually, use the dedicated gitlab job instead ("scheduled" manual job)
-        versionName = "1.9.13"
+        versionName = "1.9.14"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -108,8 +108,8 @@ android {
 
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
-    val activityVersion = "1.13.0"
-    val coreKtxVersion = "1.19.1"
+    val activityVersion = "1.13.1"
+    val coreKtxVersion = "1.20.0"
     val appcompatVersion = "1.8.0"
     val materialVersion = "1.14.0"
     val playReviewVersion = "2.0.2"
